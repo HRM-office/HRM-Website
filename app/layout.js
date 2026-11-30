@@ -1,6 +1,7 @@
 import { GeistSans } from "geist/font/sans";
 import "./globals.css";
 import { GiftOffer } from "@/components/gift";
+import { SeasonGreeting } from "@/components/season";
 import { PromoBar } from "@/components/promo-bar";
 import { Footer, Header } from "@/components/site";
 import { EMAIL, WHATSAPP } from "@/lib/content";
@@ -58,6 +59,7 @@ export default function RootLayout({ children }) {
         </a>
         <PromoBar />
         <GiftOffer />
+        <SeasonGreeting />
       </body>
     </html>
   );

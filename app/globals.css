@@ -2465,3 +2465,19 @@ html[data-gift] .promo { display: none; }
   .story__card p { margin-top: 6px; font-size: .92rem; }
   .story__card--end p { font-size: 1rem; }
 }
+
+/* ===== Festive season ===== */
+.logo { position: relative; }
+.logo__hat { position: absolute; left: -1px; top: -14px; width: 34px; height: auto; transform: rotate(-10deg); transform-origin: 50% 80%; filter: drop-shadow(0 2px 2px rgb(0 0 0 / .35)); pointer-events: none; }
+.season { position: fixed; z-index: 31; top: 132px; right: 20px; display: flex; align-items: flex-start; gap: 14px; width: min(380px, calc(100% - 32px)); padding: 16px 16px 16px 18px; border-radius: 20px; background: radial-gradient(80% 140% at 0 0, rgb(215 38 46 / .22), transparent 60%), linear-gradient(160deg, #18235a, #0e1538 70%); color: #fff; box-shadow: inset 0 1px 0 rgb(255 255 255 / .12), 0 0 0 1px rgb(255 255 255 / .08), 0 28px 56px -22px rgb(6 10 30 / .8); animation: season-in .5s cubic-bezier(.2, .9, .3, 1.15); }
+.season__ico { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; background: rgb(255 255 255 / .08); color: #ffd77a; }
+.season__ico svg { width: 26px; height: 26px; animation: season-spin 12s linear infinite; }
+.season p { display: grid; gap: 3px; line-height: 1.4; }
+.season b { font-size: 1.02rem; }
+.season p span { color: #c6cde6; font-size: .88rem; }
+.season__x { flex: none; display: grid; place-items: center; width: 30px; height: 30px; margin-left: auto; border: 1px solid rgb(255 255 255 / .16); border-radius: 50%; background: none; color: #cfd6ef; font: inherit; font-size: 1.1rem; line-height: 1; cursor: pointer; }
+.season__x:hover { border-color: rgb(255 255 255 / .35); color: #fff; }
+@keyframes season-in { from { opacity: 0; transform: translateY(-12px); } }
+@keyframes season-spin { to { rotate: 360deg; } }
+@media (max-width: 600px) { .season { top: auto; bottom: 20px; right: 16px; } }
+@media (prefers-reduced-motion: reduce) { .season, .season__ico svg { animation: none; } }

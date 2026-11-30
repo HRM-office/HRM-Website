@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, useRef } from "react";
 import { Icon } from "@/components/icons";
+import { SantaHat, useFestive } from "@/components/season";
 import { AIHR_PARTNER, EMAIL, MAPS, PHONE, PHONE_HREF, PROGRAMS, WHATSAPP } from "@/lib/content";
 
 const PROGRAM_ICONS = ["cap", "chart", "brain", "link", "book", "star"];
@@ -52,6 +53,7 @@ const Logo = ({ light, alt = "", width = 170, priority = !light }) => (
 
 export function Header() {
   const path = usePathname();
+  const festive = useFestive();
   // A click inside the mega menu must close it even while the pointer still hovers.
   const [closed, setClosed] = useState(false);
   const closeMenu = (e) => {
@@ -83,7 +85,7 @@ export function Header() {
       </a>
       <header className="header" data-scrolled={scrolled}>
         <div className="header__bar">
-          <Link className="logo" href="/" aria-label="HRM Office home"><Logo light priority width={146} /></Link>
+          <Link className="logo" href="/" aria-label="HRM Office home"><Logo light priority width={146} />{festive && <SantaHat />}</Link>
           <nav
             className="nav"
             aria-label="Main"
