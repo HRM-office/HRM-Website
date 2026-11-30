@@ -3,9 +3,9 @@
 import { useEffect, useState } from "react";
 
 // Festive season, checked in the visitor's own time zone so the site needs no rebuild to switch.
-// Hat on the logo until the end of 2 January 2027; greeting from 20 December. Preview any time with ?season=1.
+// Hat on the logo until the end of 2 January 2027; greeting from 1 December. Preview any time with ?season=1.
 const HAT_END = new Date(2027, 0, 3);
-const GREET_START = new Date(2026, 11, 20);
+const GREET_START = new Date(2026, 11, 1);
 const KEY = "hrm-season-greeted";
 
 const forced = () => { try { return new URLSearchParams(location.search).has("season"); } catch { return false; } };
