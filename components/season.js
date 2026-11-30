@@ -15,8 +15,6 @@ export function useFestive() {
   useEffect(() => {
     const yes = forced() || Date.now() < HAT_END.getTime();
     setOn(yes);
-    // Favicon wears the hat too, for the same dates.
-    if (yes) document.querySelectorAll('link[rel~="icon"]').forEach((l) => { l.href = "/icon-festive.svg"; l.type = "image/svg+xml"; });
   }, []);
   return on;
 }

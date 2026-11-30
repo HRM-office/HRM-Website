@@ -11,6 +11,7 @@ const DESCRIPTION =
   "Recruitment, HR outsourcing, HR software and training for companies, their staff and HR professionals in Nigeria and across Africa.";
 
 export const metadata = {
+  icons: { icon: [{ url: "/favicon-mark", type: "image/svg+xml" }] },
   metadataBase: new URL("https://www.hrmoffice.org"),
   title: { default: TITLE, template: "%s | HRM Office" },
   description: DESCRIPTION,
